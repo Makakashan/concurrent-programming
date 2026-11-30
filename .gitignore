@@ -2,3 +2,4 @@ target/
 dane
 wyniki
 __pycache__/
+.venv/
